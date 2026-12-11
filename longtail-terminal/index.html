@@ -98,9 +98,9 @@
 </section>
 
 <section class="lt-view" id="evidence" aria-labelledby="ev-h" hidden>
-  <div class="lt-head"><div><p class="eyebrow">04 · Traceable to provider receipts</p><h1 id="ev-h">Evidence Inspector</h1><p class="lede">Each analysis is sealed with a SHA-256 over its method, results and the provider payloads it used. Receipts form a hash chain; payloads are stored encrypted with bounded retention.</p></div><button id="ev-refresh" type="button" class="ghost">Refresh</button></div>
+  <div class="lt-head"><div><p class="eyebrow">04 · Traceable to provider receipts</p><h1 id="ev-h">Evidence Inspector</h1><p class="lede">Each analysis is sealed with a SHA-256 over its method, results and the receipts of the provider responses it used. Receipts form a hash chain and keep each response's SHA-256, size and request details; raw provider payloads are not retained.</p></div><button id="ev-refresh" type="button" class="ghost">Refresh</button></div>
   <div class="lt-kpis" id="ev-store" aria-live="polite"></div>
-  <div class="lt-card"><div class="lt-card-head"><h3>Stored analyses</h3><small>Recompute re-derives a result from decrypted, hash-verified payloads or stored observations and compares seals</small></div><div class="table-wrap"><table class="lt-table" id="ev-analyses"></table></div></div>
+  <div class="lt-card"><div class="lt-card-head"><h3>Stored analyses</h3><small>Recompute re-derives a result from stored observations and compares seals; a result that needs raw payloads is reported as not reproducible</small></div><div class="table-wrap"><table class="lt-table" id="ev-analyses"></table></div></div>
   <div class="lt-card"><div class="lt-card-head"><h3>Analysis seals</h3><small>Most recent run of each experience in this session</small></div><div class="table-wrap"><table class="lt-table" id="ev-seals"></table></div></div>
   <div class="lt-card"><div class="lt-card-head"><h3>Collection runs</h3><small id="ev-policy"></small></div><div class="table-wrap"><table class="lt-table" id="ev-runs"></table></div></div>
   <div class="lt-grid ev">
