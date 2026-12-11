@@ -4,6 +4,8 @@ Lifecycle intelligence for long-tail crypto markets: launchpad survival, liquidi
 
 Powered by CoinGecko: <https://www.coingecko.com/en/api>
 
+**Live application:** <https://aftermarket-longtail-public.blockchain-d7e.workers.dev>
+
 ## Research experiences
 
 - **Launchpad Survival Observatory**: newly listed pools on a network, their age, liquidity and survival bands, with history from stored snapshots only.
@@ -43,7 +45,13 @@ Solana is the default network and the focus of the research. The Observatory rea
 
 ## Screenshots
 
-Captured from the running product: `docs/screenshots/` (added at publication).
+Captured on 11 December 2026 from the live public deployment, showing observed CoinGecko data at that time.
+
+![Long Tail Observatory: Solana pool age against reserve, turnover by age band and venue concentration](docs/screenshots/observatory.png)
+
+![Market Fingerprint: hourly OHLC of a Solana pool with explicit coverage (168 of 168 hours, 0 missing) and a seal](docs/screenshots/fingerprint.png)
+
+![Market Dislocation Engine: venue deviation from a venue-capped reference for a tokenized equity](docs/screenshots/dislocation.png)
 
 ## Profiles
 
