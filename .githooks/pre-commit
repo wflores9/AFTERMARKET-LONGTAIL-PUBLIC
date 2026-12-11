@@ -1,0 +1,3 @@
+#!/bin/sh
+# Qualification gate: refuse commits with failing tests or staged credentials.
+exec node scripts/longtail-gate.mjs pre-commit

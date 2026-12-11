@@ -1,0 +1,32 @@
+{
+  "name": "aftermarket-longtail",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16 <23"
+  },
+  "scripts": {
+    "test": "node --test",
+    "security:local": "node scripts/verify-lock.mjs && node scripts/scan-history.mjs",
+    "longtail": "node src/longtail-cli.mjs",
+    "longtail:evidence": "node scripts/longtail-evidence.mjs",
+    "gate:ci": "node scripts/longtail-gate.mjs ci",
+    "longtail:store": "node src/longtail-store-cli.mjs",
+    "release:check": "node scripts/public-release-check.mjs",
+    "hooks:install": "git config core.hooksPath .githooks"
+  },
+  "dependencies": {
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.0-rc.3",
+    "cf": "1.0.0-rc.1",
+    "playwright-core": "1.56.1",
+    "vite": "8.4.0"
+  },
+  "overrides": {
+    "ws": "8.23.0"
+  },
+  "license": "MIT"
+}

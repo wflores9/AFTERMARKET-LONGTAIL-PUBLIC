@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#121a16"><title>AFTERMARKET / Long Tail</title><meta name="description" content="Long-tail market research on live CoinGecko observations, with figures traceable to provider receipts."><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/terminal.css"><link rel="stylesheet" href="/longtail.css"><script defer src="/charts.js"></script><script defer src="/longtail.js"></script></head>
+<body class="app lt">
+<a class="skip" href="#main">Skip to research</a>
+<div class="lt-shell">
+<aside class="lt-side" aria-label="Workspace">
+  <a href="/" class="brand-lockup" aria-label="AFTERMARKET Long Tail"><img class="mark-light" src="/brand-mark.svg" width="30" height="30" alt=""><img class="mark-dark" src="/brand-mark-reversed.svg" width="30" height="30" alt=""><span>AFTERMARKET<span class="brand-dot">.</span><small>LONG TAIL</small></span></a>
+  <nav class="lt-nav" aria-label="Research sections">
+    <a href="#observatory" data-view="observatory"><span class="nav-index">01</span>Long Tail Observatory</a>
+    <a href="#fingerprint" data-view="fingerprint"><span class="nav-index">02</span>Market Fingerprint</a>
+    <a href="#dislocation" data-view="dislocation"><span class="nav-index">03</span>Dislocation Engine</a>
+    <a href="#evidence" data-view="evidence"><span class="nav-index">04</span>Evidence Inspector</a>
+  </nav>
+  <div class="lt-provider" id="provider" role="status" aria-live="polite"><small>Provider</small><strong>Checking…</strong></div>
+  <div class="sidebar-foot"><small>Read-only · no execution · no custody</small><small><a href="https://www.coingecko.com/en/api" rel="noopener noreferrer" target="_blank">Powered by CoinGecko</a></small><small><a href="/legal">Terms and privacy</a></small></div>
+</aside>
+<div class="lt-main">
+<header class="lt-top"><nav class="crumbs" aria-label="Location"><span>Long Tail</span><span aria-hidden="true">/</span><strong id="crumb">Long Tail Observatory</strong></nav>
+  <div class="lt-top-actions"><span class="lt-badge observed" title="Every value on this screen is a provider observation or a calculation from one">● OBSERVED</span><button id="theme" class="ghost" type="button">Light</button></div></header>
+<main id="main">
+
+<section class="lt-view" id="observatory" aria-labelledby="obs-h">
+  <div class="lt-head"><div><p class="eyebrow">01 · Cross-section of new and trending pools</p><h1 id="obs-h">Long Tail Observatory</h1><p class="lede">Where long-tail liquidity forms right now: pool age against reserve, turnover by age band and venue concentration.</p></div>
+    <form id="obs-form" class="lt-controls"><label>Network<select id="obs-network"></select></label><button type="submit">Observe</button></form></div>
+  <div class="lt-kpis" id="obs-kpis" aria-live="polite"></div>
+  <div class="lt-grid two">
+    <figure class="lt-card"><figcaption><h3>Age vs reserve</h3><small>Log scales · ● new pools ◆ trending pools · hover for detail</small></figcaption><div class="chart" id="obs-scatter" role="img" aria-label="Scatter of pool age against reserve"></div></figure>
+    <figure class="lt-card"><figcaption><h3>Median turnover by age band</h3><small>24h volume ÷ reserve · empty bands are unobserved</small></figcaption><div class="chart" id="obs-bands"></div></figure>
+  </div>
+  <div class="lt-grid two">
+    <figure class="lt-card"><figcaption><h3>Venue share of reserve</h3><small id="obs-hhi"></small></figcaption><div class="chart" id="obs-venues"></div></figure>
+    <figure class="lt-card"><figcaption><h3>Liquidity bands</h3><small>Pool count by reserve band</small></figcaption><div class="chart" id="obs-liq"></div></figure>
+  </div>
+  <div class="lt-card"><div class="lt-card-head"><h3>Pools</h3><small>Select a pool to open its fingerprint</small></div><div class="table-wrap"><table class="lt-table" id="obs-table"></table></div></div>
+  <p class="lt-meta" id="obs-meta"></p>
+  <div class="lt-head sub"><div><p class="eyebrow">Persistent history</p><h2>Survival, migration and development</h2><p class="lede">From stored observations only. A pool that was not observed at a horizon is reported as unobserved, never assumed dead.</p></div><button id="obsh-load" type="button" class="ghost">Reload history</button></div>
+  <div class="lt-kpis" id="obsh-kpis" aria-live="polite"></div>
+  <div class="lt-card"><div class="lt-card-head"><h3>Pool survival by horizon</h3><small id="obsh-def"></small></div><div class="table-wrap"><table class="lt-table" id="obsh-survival"></table></div></div>
+  <div class="lt-grid two">
+    <figure class="lt-card"><figcaption><h3>DEX share of observed reserve</h3><small>Hourly · latest observation per pool · gaps are unobserved hours</small></figcaption><div class="chart" id="obsh-migration"></div></figure>
+    <figure class="lt-card"><figcaption><h3>Development by pool age</h3><small>Median reserve of the survival cohort · n = observations</small></figcaption><div class="chart" id="obsh-dev"></div></figure>
+  </div>
+  <p class="lt-meta" id="obsh-meta"></p>
+</section>
+
+<section class="lt-view" id="fingerprint" aria-labelledby="fp-h" hidden>
+  <div class="lt-head"><div><p class="eyebrow">02 · Behavioural profile from observed hourly data</p><h1 id="fp-h">Market Fingerprint</h1><p class="lede">Seven measured dimensions of how a market behaves, and how closely two markets move together on hours both were observed.</p></div></div>
+  <form id="fp-form" class="lt-controls wide">
+    <label>Market A<input id="fp-a" list="fp-suggest" required placeholder="coin:nvidia-xstock or pool:solana:ADDRESS" autocomplete="off" spellcheck="false"></label>
+    <label>Market B (optional)<input id="fp-b" list="fp-suggest" placeholder="coin:tesla-xstock" autocomplete="off" spellcheck="false"></label>
+    <label class="narrow">Window<select id="fp-hours"><option value="72">72h</option><option value="168" selected>7d</option><option value="336">14d</option><option value="720">30d</option></select></label>
+    <button type="submit">Fingerprint</button>
+    <datalist id="fp-suggest"></datalist>
+  </form>
+  <div class="lt-search"><label>Find a coin<input id="coin-search" type="search" placeholder="Search CoinGecko, e.g. tesla" autocomplete="off"></label><ul id="coin-results" class="lt-chips" aria-live="polite"></ul></div>
+  <div class="lt-fp-ids" id="fp-ids"></div>
+  <figure class="lt-card"><figcaption><h3 id="fp-price-title">Price</h3><small id="fp-price-sub">Right-hand scale · crosshair readout</small></figcaption><div class="chart tall" id="fp-price"></div><div class="chart short" id="fp-volume"></div></figure>
+  <div class="lt-grid two">
+    <figure class="lt-card"><figcaption><h3>Indexed performance</h3><small>Both markets rebased to 100 at the first common hour</small></figcaption><div class="chart" id="fp-index"></div></figure>
+    <figure class="lt-card"><figcaption><h3>Dimension differences</h3><small>(A − B) ÷ fixed scale · zero = identical</small></figcaption><div class="chart" id="fp-dims"></div></figure>
+  </div>
+  <div class="lt-card"><div class="lt-card-head"><h3>Dimensions</h3><small id="fp-compare"></small></div><div class="table-wrap"><table class="lt-table" id="fp-table"></table></div></div>
+  <p class="lt-meta" id="fp-meta"></p>
+</section>
+
+<section class="lt-view" id="dislocation" aria-labelledby="dl-h" hidden>
+  <div class="lt-head"><div><p class="eyebrow">03 · Same asset, different prices</p><h1 id="dl-h">Market Dislocation Engine</h1><p class="lede">Venue, DEX and cross-chain prices against a venue-capped volume-weighted reference (no reference with fewer than four venues), with stored history and wrapper dispersion across tokenized equities.</p></div>
+    <form id="dl-form" class="lt-controls"><label>CoinGecko coin id<input id="dl-coin" required value="nvidia-xstock" pattern="[a-z0-9\-]{1,100}" spellcheck="false" autocomplete="off"></label><label class="narrow">Threshold (bps)<input id="dl-th" type="number" min="1" max="5000" value="50"></label><button type="submit">Measure</button></form></div>
+  <div class="lt-kpis" id="dl-kpis" aria-live="polite"></div>
+  <figure class="lt-card"><figcaption><h3>Venue deviation from reference</h3><small>bps · ▲ premium ▼ discount · dashed lines at ± threshold · excluded venues listed below</small></figcaption><div class="chart auto" id="dl-venues"></div></figure>
+  <div class="lt-grid two">
+    <figure class="lt-card"><figcaption><h3>Cross-chain prices</h3><small>Reserve-weighted on pools ≥ $10k reserve</small></figcaption><div class="chart auto" id="dl-chains"></div></figure>
+    <div class="lt-card"><div class="lt-card-head"><h3>Excluded quotes</h3><small>Shown, not silently dropped</small></div><div class="table-wrap"><table class="lt-table" id="dl-excluded"></table></div></div>
+  </div>
+  <div class="lt-card"><div class="lt-card-head"><h3>Venues</h3></div><div class="table-wrap"><table class="lt-table" id="dl-table"></table></div></div>
+  <div class="lt-grid two">
+    <div class="lt-card"><div class="lt-card-head"><h3>Reference methodology</h3><small id="dl-ref-state"></small></div><dl class="lt-dl" id="dl-ref"></dl><ul class="lt-rules" id="dl-rules"></ul></div>
+    <div class="lt-card"><div class="lt-card-head"><h3>Venue classification</h3><small>Provider exchange record against market structure</small></div><div class="table-wrap"><table class="lt-table" id="dl-class"></table></div></div>
+  </div>
+  <div class="lt-head sub"><div><p class="eyebrow">Persistent history</p><h2>Dispersion, persistence and convergence</h2><p class="lede" id="dlh-lede">Stored snapshots for watchlist coins.</p></div></div>
+  <div class="lt-kpis" id="dlh-kpis" aria-live="polite"></div>
+  <figure class="lt-card"><figcaption><h3>P10–P90 dispersion over time</h3><small>bps · one point per stored snapshot · gaps are unobserved</small></figcaption><div class="chart" id="dlh-disp"></div></figure>
+  <div class="lt-grid two">
+    <div class="lt-card"><div class="lt-card-head"><h3>Persistence and convergence</h3><small id="dlh-def"></small></div><div class="table-wrap"><table class="lt-table" id="dlh-venues"></table></div></div>
+    <div class="lt-card"><div class="lt-card-head"><h3>Anomalies</h3><small>Select one to open its receipt</small></div><div class="table-wrap"><table class="lt-table" id="dlh-anoms"></table></div></div>
+  </div>
+  <p class="lt-meta" id="dlh-meta"></p>
+  <div class="lt-head sub"><div><p class="eyebrow">Tokenized equities</p><h2>Apparent wrapper dispersion</h2><p class="lede">One issuer and share class, several fresh, identified wrappers. Wrapper unit ratios and corporate actions are unverified, so dispersion is apparent and never a dislocation; stale, ambiguous and incompatible wrappers are excluded with reasons.</p></div><button id="eq-load" type="button" class="ghost">Load equities board</button></div>
+  <div class="lt-kpis" id="eq-kpis"></div>
+  <div class="lt-grid two">
+    <figure class="lt-card"><figcaption><h3>Apparent dispersion by underlying</h3><small>bps between highest and lowest comparable wrapper price · 1:1 assumed, unverified · names with 2+ comparable wrappers</small></figcaption><div class="chart auto" id="eq-chart"></div></figure>
+    <figure class="lt-card"><figcaption><h3 id="eq-detail-h">Wrappers</h3><small id="eq-detail-sub">Select an underlying</small></figcaption><div class="chart auto" id="eq-detail"></div></figure>
+  </div>
+  <div class="lt-card"><div class="table-wrap"><table class="lt-table" id="eq-table"></table></div></div>
+  <div class="lt-card"><div class="lt-card-head"><h3>Corporate-action suspicions</h3><small id="eqh-sub">From stored history</small></div><div class="table-wrap"><table class="lt-table" id="eqh-events"></table></div></div>
+  <p class="lt-meta" id="dl-meta"></p>
+</section>
+
+<section class="lt-view" id="evidence" aria-labelledby="ev-h" hidden>
+  <div class="lt-head"><div><p class="eyebrow">04 · Traceable to provider receipts</p><h1 id="ev-h">Evidence Inspector</h1><p class="lede">Each analysis is sealed with a SHA-256 over its method, results and the provider payloads it used. Receipts form a hash chain; payloads are stored encrypted with bounded retention.</p></div><button id="ev-refresh" type="button" class="ghost">Refresh</button></div>
+  <div class="lt-kpis" id="ev-store" aria-live="polite"></div>
+  <div class="lt-card"><div class="lt-card-head"><h3>Stored analyses</h3><small>Recompute re-derives a result from decrypted, hash-verified payloads or stored observations and compares seals</small></div><div class="table-wrap"><table class="lt-table" id="ev-analyses"></table></div></div>
+  <div class="lt-card"><div class="lt-card-head"><h3>Analysis seals</h3><small>Most recent run of each experience in this session</small></div><div class="table-wrap"><table class="lt-table" id="ev-seals"></table></div></div>
+  <div class="lt-card"><div class="lt-card-head"><h3>Collection runs</h3><small id="ev-policy"></small></div><div class="table-wrap"><table class="lt-table" id="ev-runs"></table></div></div>
+  <div class="lt-grid ev">
+    <div class="lt-card"><div class="lt-card-head"><h3>Provider receipts</h3><small id="ev-count"></small></div><div class="table-wrap tall"><table class="lt-table" id="ev-table"></table></div></div>
+    <div class="lt-card"><div class="lt-card-head"><h3>Receipt</h3><small id="ev-verified"></small></div><dl class="lt-dl" id="ev-receipt"></dl><pre class="lt-pre" id="ev-payload" tabindex="0">Select a receipt.</pre></div>
+  </div>
+</section>
+
+</main>
+<footer class="lt-foot"><span><a href="https://www.coingecko.com/en/api" rel="noopener noreferrer" target="_blank">Powered by CoinGecko</a>. Observations are not executable prices, forecasts or investment advice. <a href="/legal">Terms and privacy</a>.</span><span id="foot-status"></span></footer>
+</div>
+</div>
+<div class="lt-tip" id="tip" role="tooltip" hidden></div>
+</body>
+</html>

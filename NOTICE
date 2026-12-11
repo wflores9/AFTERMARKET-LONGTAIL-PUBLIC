@@ -1,0 +1,17 @@
+AFTERMARKET Long Tail
+Copyright (c) 2026 William Flores
+AFTERMARKET — A Flores Lab Project. Flores Lab is not a registered company or
+separate legal entity; the copyright holder is William Flores, an individual.
+
+Trademarks. The AFTERMARKET name, the segmented-A mark and the brand artwork
+(terminal/brand-mark.svg, terminal/brand-mark-reversed.svg,
+terminal/favicon.svg) identify AFTERMARKET. The MIT License grants no right to
+use them other than to describe the origin of the software.
+
+Market data. Data shown by the software is supplied by CoinGecko
+(https://www.coingecko.com/en/api) under the CoinGecko API terms. It is not
+part of this repository and is not covered by its license. Displays must keep
+the "Powered by CoinGecko" attribution and link.
+
+Third-party software. Dependencies are listed in package.json and
+package-lock.json and are distributed under their own licenses.

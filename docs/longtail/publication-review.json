@@ -1,0 +1,240 @@
+{
+ "format": "aftermarket-longtail-publication-review-v1",
+ "note": "Human review of content the publication scan cannot clear by path or harvested value. Media by SHA-256 of content; lines by the first 16 hex of SHA-256 of the whitespace-normalised line. No reviewed text is stored here. Any media or observation-phrasing line not listed fails publication qualification.",
+ "reviewedAt": "2026-12-09",
+ "media": [
+  {
+   "sha256": "c2b3eedb4e0b9fb00165ba5baf0ab3552ad701e7f6d4b4bff309e657e051a9fc",
+   "path": "terminal/workspace-preview.webp",
+   "kind": "webp",
+   "reason": "Screenshot of the AFTERMARKET chart interface rendering the labelled synthetic demonstration (caption: 23 synthetic hourly bars; constructed round values). Reviewed visually: no provider data, no observed values, no third-party branding."
+  }
+ ],
+ "lines": [
+  {
+   "fingerprint": "00c63359531a0238",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "0afc1a516cc7313b",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "19c3571594c0c063",
+   "class": "band",
+   "reason": "Liquidity band labels used as filter options or grouping rules (fixed constants), not observed values."
+  },
+  {
+   "fingerprint": "19c9001e5922b43f",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "2117f8b9284398b1",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "2154284314426c22",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "2abcdafa2d3f4cac",
+   "class": "pricing",
+   "reason": "Proposed AFTERMARKET subscription pricing (own commercial hypothesis), not market data."
+  },
+  {
+   "fingerprint": "2b1a9d52a00fde3d",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "2f0bffd8b24539bd",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "323cc1515933c544",
+   "class": "pricing",
+   "reason": "Proposed AFTERMARKET subscription pricing (own commercial hypothesis), not market data."
+  },
+  {
+   "fingerprint": "35823273720c2a48",
+   "class": "band",
+   "reason": "Liquidity band labels used as filter options or grouping rules (fixed constants), not observed values."
+  },
+  {
+   "fingerprint": "40974bee43471fa8",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "40e7d5abcc4858b0",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "427a658a8d99ee1a",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "4ae9d222d7e6d412",
+   "class": "band",
+   "reason": "Liquidity band labels used as filter options or grouping rules (fixed constants), not observed values."
+  },
+  {
+   "fingerprint": "4e6bfc01a8cb6d71",
+   "class": "synthetic",
+   "reason": "Constructed sentence inside the R03 regression test that proves paraphrased observations are detected; fabricated test input, not provider data."
+  },
+  {
+   "fingerprint": "51d301fbdca315d4",
+   "class": "pricing",
+   "reason": "Proposed AFTERMARKET subscription pricing (own commercial hypothesis), not market data."
+  },
+  {
+   "fingerprint": "527474d2bae71bce",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "529c1d46368a23a6",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "57c87fa2289f7549",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "68c049da10a98283",
+   "class": "pricing",
+   "reason": "Proposed AFTERMARKET subscription pricing (own commercial hypothesis), not market data."
+  },
+  {
+   "fingerprint": "73963fc443bff359",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "7ecec9419c38e793",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "86b19bb5871053a4",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "880e5fb20ef6b2be",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "9784937efe7cad47",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "97860e65f3c7f939",
+   "class": "pricing",
+   "reason": "Proposed AFTERMARKET subscription pricing (own commercial hypothesis), not market data."
+  },
+  {
+   "fingerprint": "985584ddd372ba04",
+   "class": "pricing",
+   "reason": "Proposed AFTERMARKET subscription pricing (own commercial hypothesis), not market data."
+  },
+  {
+   "fingerprint": "9ee0696ff6394002",
+   "class": "synthetic",
+   "reason": "Describes the labelled synthetic demonstration (constructed values), not provider observations."
+  },
+  {
+   "fingerprint": "9f54ec1da1f41dce",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "a226c584a6000469",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "a7cd7e242e4cfe14",
+   "class": "band",
+   "reason": "Liquidity band labels used as filter options or grouping rules (fixed constants), not observed values."
+  },
+  {
+   "fingerprint": "b28c2b0eb074913b",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "b44a7a4551b20b18",
+   "class": "band",
+   "reason": "Liquidity band labels used as filter options or grouping rules (fixed constants), not observed values."
+  },
+  {
+   "fingerprint": "c3507b510260d4c0",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "d2a011d61bd24acb",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "d425d5018281b85b",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "d6dbc0e014a79848",
+   "class": "label",
+   "reason": "UI or metric label containing a unit scale, not an observed value."
+  },
+  {
+   "fingerprint": "d8b945782db500e8",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "ee4271c00fc8280f",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "f3c418e02b635e90",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "f5deb62264b6c81e",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  },
+  {
+   "fingerprint": "fb58e899217b4b87",
+   "class": "pricing",
+   "reason": "Proposed AFTERMARKET subscription pricing (own commercial hypothesis), not market data."
+  },
+  {
+   "fingerprint": "fcfbc78a4eee801d",
+   "class": "label",
+   "reason": "UI or metric label containing a unit scale, not an observed value."
+  },
+  {
+   "fingerprint": "ff6d25c30d2e26a0",
+   "class": "threshold",
+   "reason": "Methodology threshold or eligibility rule stated by AFTERMARKET (fixed constant), not an observed market value."
+  }
+ ]
+}
